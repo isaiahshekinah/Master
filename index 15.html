@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Alignment & Spacing Demonstration</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="./dist/output.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+    <main class="bg-white px-5 py-9 border border-gray-300 m-auto mx-5 my-5 space-y-5">
+
+        <h1 class="text-3xl font-bold text-center">Text Alignment & Spacing Demonstration</h1>
+
+        <div class="bg-gray-200 space-y-5 px-5 py-5">
+            <h2 class="text-xl font-bold">Text Alignment</h2>
+
+            <h3 class="text-lg font-bold">Left Aligned (Default)</h3>
+
+            <p>This text is aligned to the left side of the container. This is the default alignment for most languages that read left-to-right.</p>
+
+            <h3 class="text-lg font-bold text-center">Center Aligned</h3>
+
+            <p>This text is centered within its container. Center alignment is often used for headings, titles, and special emphasis.</p>
+
+            <h3 class="text-lg font-bold text-right">Right Aligned</h3>
+
+            <p>This text is aligned to the right side of the container. Right alignment is common for numbers and dates in tables</p>
+
+            <h3 class="text-lg font-bold text-justify">Justified Alignment</h3>
+
+            <p>This text is justified, meaning it stretches to fill the entire width of the container. Justified text creates clean edges on both sides but can sometimes create uneven spacing between words. This is commonly used in newspapers, books, and magazines for a formal appearance.</p>
+        </div>
+
+
+        <div class="bg-gray-200 space-y-5 px-5 py-5">
+
+            <h2 class="text-xl font-bold">Line Height</h2>
+
+            <h3 class="text-lg font-bold">Normal Line Height</h3>
+
+            <p>This paragraph has normal line height. The spacing between lines is determined by the browser's default settings. This text demonstrates how normal line spacing appears in a typical paragraph with multiple lines to show the vertical rhythm of the text.</p>
+
+            <h3 class="text-lg font-bold">Tight Line Height (1.2)</h3>
+
+            <p class="leading-[1.2]">This paragraph has tight line height (1.2 times the font size). The lines are closer together which can be useful for saving space. However, text that is too tightly spaced can become difficult to read, especially with longer paragraphs or smaller font sizes.</p>
+
+            <h3 class="text-lg font-bold">Loose Line Height (2.0)</h3>
+
+            <p class="leading-[2.0]">This paragraph has loose line height (2.0 times the font size). The increased spacing between lines improves readability and gives a more open, airy feel to the text. This is often used in designs that prioritize readability and accessibility.</p>
+
+        </div>
+
+
+        <div class="bg-gray-200 space-y-5 px-5 py-5">
+
+            <h2 class="text-xl font-bold">Text Indentation</h2>
+
+            <h3 class="text-lg font-bold">No Indentation</h3>
+
+            <p>This paragraph has no first line indentation. All lines start at the same position, which is common in web content and digital media where space is limited and readability is prioritized.</p>
+
+            <h3 class="text-lg font-bold indent-[40px]">Standard Indentation (40px)</h3>
+
+            <p class="indent-[40px]">This paragraph has a standard first line indentation of 40 pixels. The first line is indented while subsequent lines start at the normal margin. This traditional formatting style is common in printed books and formal documents.</p>
+
+            <h3 class="text-lg font-bold -indent-[20px]">Negative Indentation (-20px)</h3>
+
+            <p class="-indent-[20px]">This paragraph has a negative first line indentation of -20 pixels with a compensating left margin. The first line extends to the left of the normal text block, creating a hanging indent effect often used in bibliographies and reference lists.</p>
+        </div>
+
+        <div class="bg-gray-200 space-y-5 px-5 py-5">
+
+            <h2 class="text-xl font-bold">Letter & Word Spacing</h2>
+
+            <h3 class="text-lg font-bold">Normal Spacing</h3>
+
+            <p>This text has normal letter and word spacing. The distance between characters and words follows the font's default metrics, providing optimal readability for continuous text.</p>
+
+            <h3 class="text-lg font-bold tracking-[3px]">Wide Letter Spacing (3px)</h3>
+
+            <p class="tracking-[3px]">This text has increased letter spacing of 3 pixels. Wider letter spacing can improve readability for headings, logos, or text in all caps, but may reduce reading speed for body text.</p>
+
+            <h3 class="text-lg font-bold -tracking-[1px]">Tight Letter Spacing (-1px)</h3>
+
+            <p class="-tracking-[1px]">This text has reduced letter spacing of -1 pixel. Tighter letter spacing can create a denser, more compact appearance but may reduce legibility if overused.</p>
+
+            <h3 class="text-lg font-bold tracking-[10px] ">Wide Word Spacing (10px)</h3>
+
+            <p class="tracking-[10px]">This text has increased word spacing of 10 pixels. Wider word spacing creates more separation between words which can sometimes improve readability in justified text or specific design contexts.</p>
+
+            <h3 class="text-lg font-bold -tracking-[2px] ">Tight Word Spacing (-2px)</h3>
+
+            <p class="-tracking-[2px]">This text has reduced word spacing of -2 pixels. Tighter word spacing brings words closer together, which can be useful for fitting more text in limited spaces but may reduce readability.</p>
+        </div>
+
+
+         <div class="bg-gray-200 space-y-5 px-5 py-5">
+            <h2 class="text-xl font-bold">Vertical Alignment</h2>
+
+            <p>Vertical alignment controls how inline and inline-block elements align with surrounding text:</p>
+
+            <div class="p-6 text-md text-black space-x-4">
+               <span class="inline-block align-baseline">Baseline:</span>
+               <div class="inline-block w-32 h-20 border-2 border-sky-600 text-center content-center font-medium">
+                Baseline
+               </div>
+
+
+
+                <span class="inline-block align-top">Top:</span>
+               <div class="inline-block w-32 h-20 border-2 border-sky-600 text-center content-center font-medium">
+                Top
+               </div>
+
+                <span class="inline-block align-middle">Middle:</span>
+               <div class="inline-block w-32 h-20 border-2 border-sky-600 text-center content-center font-medium">
+                Middle
+               </div>
+
+                <span class="inline-block align-bottom">Bottom:</span>
+               <div class="inline-block w-32 h-20 border-2 border-sky-600 text-center content-center font-medium">
+                Bottom
+               </div>
+            </div>
+
+            <p>Inline elements with different vertical alignments: <span class="bg-yellow-500">top</span>, <span class="bg-yellow-500">middle</span>, <span class="bg-yellow-500">baseline</span>, <span class="bg-yellow-500">bottom</span></p>
+
+        </div>
+
+
+    </main>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <script>
+        // function add(a, b, c, d, e) {
+        //     let sum = 0;
+
+        //     if (a !== 2) {
+        //         sum = sum + a;
+        //     }
+
+        //     if (b !== 2) {
+        //         sum = sum + b;
+        //     }
+
+        //     if (c !== 2) {
+        //         sum = sum + c;
+        //     }
+            
+        //     if (d !==2) {
+        //         sum = sum + d;
+        //     }
+
+        //     if (e !== 2) {
+        //         sum = sum + e;
+        //     }
+
+        //     return sum;
+        // }
+
+        // const r1 = add(10, 2, 2, 2, 3);
+        // console.log(r1);
+
+        //Arrays
+        // let selectedColors = ['red', 'blue', 'green'];
+        // selectedColors[3] = 'yellow';
+        // console.log(selectedColors.length);
+
+        // function greet(name, lastName) {
+        //     let favColors = ['red', 'yellow', 'blue'];
+        //     console.log('Hello ' + name, lastName, favColors);
+        // }
+
+
+        // greet('My', 'Baby');
+
+        //Loops for, while, do...while for..in, for..of 
+
+        // for (let i = 1; i < 15; i++) {
+        //     if(i % 2 !== 0) 
+        //     console.log(i)
+        // }
+        
+      
+        // const numb = (10, 2, 2, 4, 5);
+        // let sum = 0
+
+        // for(let i = 2; i < numb.length; i++){
+        //     if(numb(i) == 2){
+        //         continue;
+        //     }
+        //     sum = sum + numb(i);
+
+        //     console.log(sum);
+        // }
+        
+        // function highest(a, b, c, d, e) {
+        //     let numbers = [a, b, c, d, e];
+        //     let max = numbers[0];
+
+        //     for (let i = 1; i < numbers.length; i++) {
+        //         if (numbers[i] > max) {
+        //             max = numbers[i];
+        //         }
+        //     }
+        //     return max;
+        // }
+        // console.log(highest(10, 25, 8, 26, 3));
+       
+    //     let fruits = 'mango';
+    //     let age = 25;
+    //     let online = true;
+
+    //     let selectedColors = ['Yellow', 'Blue', 'Pink'];
+    //     selectedColors.push('white', 'purple', 'green');
+        
+    //    selectedColors.splice(0, 1);
+    //    selectedColors.splice(1, 1);
+    //    selectedColors.splice(2, 1);
+
+    //    selectedColors [2] = 'Grey'
+
+       
+    //    console.log(selectedColors);
+
+
+
+        // console.log(age);
+        // console.log(online);
+        // console.log(selectedColors);
+
+        //console.log(selectedColors[2]);
+        //CRUD create read update delete
+
+        //.push('mango') to add to the array to add
+        //.splice (1, 2) to delete
+
+
+
+    </script>
+</body>
+</html>

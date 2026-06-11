@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Hover Effects</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="./dist/output.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+    <main class="bg-gray-200 min-h-screen p-5 space-y-10 content-center">
+
+        <div class="bg-gradient-to-r from-purple-600 to-purple-400 w-50 h-60 rounded-xl flex items-center justify-center text-lg font-bold text-white hover:shadow-2xl hover:rotate-5 transition-all duration-500 ease-in-out">
+            Hover Me!
+     </div>
+
+     <button class="bg-green-600 text-white font-bold py-4 px-6 cursor-pointer rounded-full hover:bg-green-500 transition-all duration-300 ease-in-out hover:shadow-2xl hover:-translate-y-1">
+        Hover Button
+     </button>
+
+     <div class="bg-red-800 w-50 h-50 rounded-full flex items-center justify-center text-lg font-bold text-white hover:bg-red-400 hover:shadow-2xl transition-all duration-500 ease-in-out">
+           Fade on Hover!
+     </div>
+
+    </main>
+     
+</body>
+</html>

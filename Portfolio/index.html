@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PORTFOLIO</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="./dist/output.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-[#121824] min-h-screen text-[#ffffff]">
+
+    <header class="w-full py-4 px-4 sm:px-6 md:px-12 lg:px-16">
+
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+        <div class="text-[#06B6D4] font-bold text-[24px]">
+            ISAIAH <span class="text-[#94A3B8]">S.</span>
+        </div>
+
+         <button id="menu-btn" class="text-white text-3xl md:hidden cursor-pointer transition-all duration-300 ease-in-out">
+            <svg id="open-icon"
+            xmlns="http://www.w3.org/2000/svg" 
+            width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu-icon lucide-menu transition-all duration-300 ease-in-out"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+
+            <svg id="close-icon"
+            xmlns="http://www.w3.org/2000/svg" 
+            width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden lucide lucide-x-icon lucide-x transition-all duration-300 ease-in-out"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+
+        <nav class="hidden md:block max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <ul class="text-[#94A3B8] text-[16px] flex items-center justify-center gap-5">
+                <li class="hover:text-[#06B6D4] hover:border-b-2 transition-colors duration-300 ease-in"><a href="#">About</a></li>
+                <li class="hover:text-[#06B6D4] hover:border-b-2 transition-colors duration-300 ease-in"><a href="#">Experience</a></li>
+                <li class="hover:text-[#06B6D4] hover:border-b-2 transition-colors duration-300 ease-in"><a href="#">Projects</a></li>
+                <li class="hover:text-[#06B6D4] hover:border-b-2 transition-colors duration-300 ease-in"><a href="#">Contact</a></li>
+            </ul>
+
+        </nav>
+    </div>
+
+    <nav id="mobile-menu" class="hidden md:hidden mt-3">
+        <ul class="flex flex-col gap-4 text-[#94A3B8] text-center">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Experience</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    </header>
+
+    <main class="md:mt-16 rounded-md space-y-6">
+        
+        <section class="bg-gradient-to-r from-[#121824] to-[#0B0F19] flex items-center justify-center min-h-[50vh] p-6 w-full py-12 md:py-20 px-4 sm:px-6 md:px-12 lg:px-16">
+
+            <div class="flex flex-col md:flex-row items-center justify-start max-w-5xl w-full gap-8 md:gap-32">
+                
+                <div class="relative w-64 h-64 border-2 border-[#06B6D4] rounded-sm shadow-[0_0_20px_rgba(52,211,153,0.2)] shrink-0">
+
+                <img src="./20250729_13460.jpg"
+                alt="profile"
+                class="w-full h-full"
+                
+                />
+                
+                </div>
+
+                <div class="w-full md:max-w-xl md:text-left space-y-2 text-center">
+                    <h2 class="font-bold md:text-4xl text-2xl text-[#f5f5f5]"
+                    data-aos="fade-right"
+                    data-aos-duration="1000"
+                    >Hi, I'm Isaiah<span class="text-[#06B6D4]">.</span></h2>
+                    <p class="md:text-xl text-[#94A3B8]"
+                    data-aos="fade-right"
+                    data-aos-duration="1000"
+                    >I Build Secure, Responsive Web Application<span>.</span></p>
+
+                <div class="flex gap-6 items-center justify-center md:justify-start"
+                div data-aos="fade-down-left"
+                data-aos-duration="2000"
+
+                >
+                <img 
+                 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" 
+                 class="w-8 h-8 object-contain" 
+                alt="HTML5 Logo" 
+                />
+                
+                <img 
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                class="w-6 h-6 object-contain"
+                alt="JavaScript Logo"
+                />
+
+
+                
+                <img 
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
+                class="w-8 h-8 object-contain"
+                alt="figma logo"
+                />
+          
+
+
+                 <img 
+                 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original-wordmark.svg" 
+                 class="w-12 h-12 object-contain"
+                 alt="tailwindcss logo"
+                 />
+
+                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" color="green" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check-icon lucide-shield-check">
+                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>
+                    <path d="m9 12 2 2 4-4"/>
+                </svg>
+                    </div>
+                </div>
+            </div>
+        </section>  
+
+        <section class="flex items-center justify-center p-9">
+            
+            <div class="flex flex-wrap items-center justify-center gap-3 w-full max-w-5xl mx-auto px-4 font-bold text-sm tracking-wide"
+            data-aos="fade-up"
+            data-aos-anchor-placement="center-center"
+            data-aos-duration="2000"
+            >
+
+                <div class="bg-[#94A3B8] px-3 py-2 rounded-full">WEB</div>
+                <div class="bg-[#06B6D4] px-3 py-2 rounded-full ">PROGRAMMING</div>
+                <div class="bg-[#94A3B8] px-3 py-2 rounded-full ">DEVELOPMENT</div>
+                <div class="bg-[#06B6D4] px-3 py-2 rounded-full ">SECURITY</div>
+                <div class="bg-[#94A3B8] px-3 py-2 rounded-full ">JAVASCRIPT</div>
+                <div class="bg-[#06B6D4] px-3 py-2 rounded-full ">CSS</div>
+                <div class="bg-[#94A3B8] px-3 py-2 rounded-full ">HTML</div>
+                <div class="bg-[#06B6D4] px-3 py-2 rounded-full ">GIT</div>
+                <div class="bg-[#94A3B8] px-3 py-2 rounded-full ">FIGMA</div>
+                
+            </div>
+            
+        </section>
+
+        <h1 class="md:text-[38px] text-[24px] text-center mb-5">About<span class="text-[#06B6D4]">.</span></h1>
+
+        <section class="bg-gradient-to-r from-[#0B0F19] to-[#121824] flex items-center justify-center min-h-[50vh] p-6 w-full py-12 md:py-20 px-4 sm:px-6 md:px-12 lg:px-16 mb-16">
+
+            <div class="flex flex-col md:flex-row items-center justify-start max-w-5xl w-full gap-8 md:gap-32">
+                
+                <div class="relative w-64 h-64 border-2 border-[#06B6D4] rounded-sm shadow-[0_0_20px_rgba(52,211,153,0.2)] shrink-0"
+                data-aos="fade-right"
+                data-aos-duration="1000"
+                >
+                    <img src="//i.pinimg.com/1200x/86/f3/97/86f397cce8974ec841776c26d2604295.jpg"
+                    class="w-full h-full"
+                    alt="code"
+                    />
+                </div>
+
+                <div class="md:text-left space-y-2 px-5"
+                data-aos="fade-left"
+                data-aos-duration="1000"
+                >
+                    <p class="md:text-xl text-[#94A3B8]">I am a Front-End Developer passionate about crafting seamless user experiences and writing secure code.</p>
+                    <p class="md:text-xl text-[#94A3B8]">With a solid foundation in HTML, CSS, JavaScript, combined with Cyber Security training, I approach software engineering with a safety-first mindset.</p> 
+                    <p class="md:text-xl text-[#94A3B8]">I don't just build for web; I build to protect.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <h1 class="md:text-[38px] text-[24px] text-center mt-5">Experience<span class="text-[#06B6D4]">.</span></h1>
+
+        <section class="bg-gradient-to-r from-[#121824] to-[#0B0F19] flex items-center justify-center min-h-[50vh] p-6 w-full py-12 md:py-20 px-4 sm:px-6 md:px-12 lg:px-16">
+
+            <div class="flex flex-col md:flex-row items-center justify-start max-w-5xl w-full gap-8 md:gap-32 text-[#94A3B8]">
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt reiciendis cupiditate ad, magnam tempora aut adipisci repellat animi, suscipit id voluptatum modi labore iusto perspiciatis. Dolorem sapiente cupiditate ipsa ab?
+                </p>
+
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam debitis amet voluptatem praesentium consequatur modi omnis optio iure, non assumenda veritatis maxime eum neque unde. Obcaecati at harum dicta impedit.
+                </p>
+
+
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dicta rerum vel sit accusantium explicabo excepturi, eius eum facere. Labore, recusandae! Eius adipisci rem provident quidem nobis ipsam quibusdam labore harum?
+                </p>
+
+                </div>
+        </section>  
+
+
+        <h1 class="md:text-[38px] text-[24px] text-center mb-5">Projects<span class="text-[#06B6D4]">.</span></h1>
+
+        <section class="bg-gradient-to-r from-[#0B0F19] to-[#121824] min-h-[50vh] flex flex-col items-center justify-center py-16 px-4 md:px-12 w-full mx-auto">
+
+            <div data-aos="fade-right" data-aos-duration="1000"  class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-5xl w-full gap-8 justify-items-center px-4">
+            
+                <div class="flex flex-col gap-4">
+
+                    <div class="relative w-64 h-64 border-2 border-[#06B6D4] rounded-sm shadow-[0_0_20px_rgba(52,211,153,0.2)] shrink-0">
+                        <img src="https://i.pinimg.com/736x/bd/cb/59/bdcb59330b04884ed3a141d517443c39.jpg"
+                        class="w-full h-full"
+                        />
+
+                    </div>
+
+                    <div class="w-64 overflow-hidden">
+                    <p class="text-[#94A3B8] text-sm leading-relaxed ">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum iste molestias recusandae consectetur! Asperiores, quod? Eligendi aut, suscipit maxime vero eius, facere quae dolorum voluptates fugit, fugiat autem eum velit.
+                    </p>
+                    </div>
+
+                </div>
+                
+                <div class="flex flex-col gap-4">
+
+                    <div class="relative w-64 h-64 border-2 border-[#06B6D4] rounded-sm shadow-[0_0_20px_rgba(52,211,153,0.2)] shrink-0">
+                        <img src="https://i.pinimg.com/736x/d6/a4/b1/d6a4b19754f1627b4c621a53fa84279b.jpg" 
+                        class="w-full h-full"
+                        />
+
+                    </div>
+
+                    <div class="w-64 overflow-hidden">
+                    <p class="text-[#94A3B8] text-sm leading-relaxed ">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum iste molestias recusandae consectetur! Asperiores, quod? Eligendi aut, suscipit maxime vero eius, facere quae dolorum voluptates fugit, fugiat autem eum velit.
+                    </p>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col gap-4">
+
+                    <div class="relative w-64 h-64 border-2 border-[#06B6D4] rounded-sm shadow-[0_0_20px_rgba(52,211,153,0.2)] shrink-0">
+
+                      <img src="https://i.pinimg.com/1200x/a9/4e/99/a94e99b8ee901cbf7159a4efc166047b.jpg"
+                      class="w-full h-full"
+                      /> 
+                    </div>
+
+                    <div class="w-64 overflow-hidden">
+                    <p class="text-[#94A3B8] text-sm leading-relaxed ">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum iste molestias recusandae consectetur! Asperiores, quod? Eligendi aut, suscipit maxime vero eius, facere quae dolorum voluptates fugit, fugiat autem eum velit.
+                    </p>
+                    </div>
+                </div>
+                
+
+            </div>
+        </section>
+
+         <h1 class="md:text-[38px] text-[24px] text-center mt-5">Contact<span class="text-[#06B6D4]">.</span></h1>
+
+        <section class="bg-gradient-to-r from-[#121824] to-[#0B0F19] p-6 min-h-[50vh]">
+            <h3 class="text-center text-[#94A3B8]">Contact me or follow my social media</h3>
+
+            <div class="flex items-center justify-center pt-6 px-40 md:px-12">
+
+            <div class="flex justify-between gap-8">
+
+             <div class="flex items-start justify-between w-40 md:w-60 rounded border-1 border-[#94A3B8] px-2 py-1 hover:bg-[#06B6D4]" data-aos="fade-right" data-aos-duration="1000">
+                    <a href="#"><div class="flex gap-1 items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" 
+                        class="w-4 h-4"
+                        fill="#ffffff"
+                        viewBox="0 0 448 512"><path d="M416 32L31.9 32C14.3 32 0 46.5 0 64.3L0 447.7C0 465.5 14.3 480 31.9 480L416 480c17.6 0 32-14.5 32-32.3l0-383.4C448 46.5 433.6 32 416 32zM135.4 416l-66.4 0 0-213.8 66.5 0 0 213.8-.1 0zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77zM384.3 416l-66.4 0 0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2z"/></svg>
+          
+                        <p class="text-[14px]">Linkedin</p>
+                    </div>
+                    <div class="flex justify-end items-center grow h-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" color="#06B6D4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-up-right-icon lucide-move-up-right"><path d="M13 5H19V11"/><path d="M19 5L5 19"/></svg></a>
+                    </div>
+                </div>
+
+
+                 <a href="#"><div class="flex items-start justify-between w-40 md:w-60 rounded border-1 border-[#94A3B8] hover:bg-[#06B6D4] px-2 py-1" data-aos="fade-left" data-aos-duration="1000">
+
+                    <div class="flex gap-1 items-center justify-center">
+                          
+            <svg viewBox="0 0 128 128" 
+            class="h-4 w-4">
+            <g fill="#ffffff">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M64 5.103c-33.347 0-60.388 27.035-60.388 60.388 0 26.682 17.303 49.317 41.297 57.303 3.017.56 4.125-1.31 4.125-2.905 0-1.44-.056-6.197-.082-11.243-16.8 3.653-20.345-7.125-20.345-7.125-2.747-6.98-6.705-8.836-6.705-8.836-5.48-3.748.413-3.67.413-3.67 6.063.425 9.257 6.223 9.257 6.223 5.386 9.23 14.127 6.562 17.573 5.02.542-3.903 2.107-6.568 3.834-8.076-13.413-1.525-27.514-6.704-27.514-29.843 0-6.593 2.36-11.98 6.223-16.21-.628-1.52-2.695-7.662.584-15.98 0 0 5.07-1.623 16.61 6.19C53.7 35 58.867 34.327 64 34.304c5.13.023 10.3.694 15.127 2.033 11.526-7.813 16.59-6.19 16.59-6.19 3.287 8.317 1.22 14.46.593 15.98 3.872 4.23 6.215 9.617 6.215 16.21 0 23.194-14.127 28.3-27.574 29.796 2.167 1.874 4.097 5.55 4.097 11.183 0 8.08-.07 14.583-.07 16.572 0 1.607 1.088 3.49 4.148 2.897 23.98-7.994 41.263-30.622 41.263-57.294C124.388 32.14 97.35 5.104 64 5.104z"></path><path d="M26.484 91.806c-.133.3-.605.39-1.035.185-.44-.196-.685-.605-.543-.906.13-.31.603-.395 1.04-.188.44.197.69.61.537.91zm2.446 2.729c-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254.298-.266.844-.14 1.24.28.394.426.472.984.17 1.255zM31.312 98.012c-.37.258-.976.017-1.35-.52-.37-.538-.37-1.183.01-1.44.373-.258.97-.025 1.35.507.368.545.368 1.19-.01 1.452zm3.261 3.361c-.33.365-1.036.267-1.552-.23-.527-.487-.674-1.18-.343-1.544.336-.366 1.045-.264 1.564.23.527.486.686 1.18.333 1.543zm4.5 1.951c-.147.473-.825.688-1.51.486-.683-.207-1.13-.76-.99-1.238.14-.477.823-.7 1.512-.485.683.206 1.13.756.988 1.237zm4.943.361c.017.498-.563.91-1.28.92-.723.017-1.308-.387-1.315-.877 0-.503.568-.91 1.29-.924.717-.013 1.306.387 1.306.88zm4.598-.782c.086.485-.413.984-1.126 1.117-.7.13-1.35-.172-1.44-.653-.086-.498.422-.997 1.122-1.126.714-.123 1.354.17 1.444.663zm0 0"></path></g>
+            </svg>
+          
+          
+          
+                        <p class="text-[14px]">Github</p>
+                    </div>
+                    <div class="flex justify-end items-center grow h-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" color="#06B6D4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-up-right-icon lucide-move-up-right"><path d="M13 5H19V11"/><path d="M19 5L5 19"/></svg></a>
+                    </div>
+                </div>
+
+
+            </div>
+            </div>
+
+             <div class="flex items-center justify-center p-4 px-40 md:px-12">
+
+            <div class="flex justify-between gap-8">
+
+             <div class="flex items-start justify-between w-40 md:w-60 hover:bg-[#06B6D4] rounded border-1 border-[#94A3B8] px-2 py-1" 
+             data-aos="fade-right">
+                    <a href="#"><div class="flex gap-1 items-center justify-center">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                        class="w-4 h-4"
+                        fill="#ffffff"
+                        viewBox="0 0 448 512">
+                        <path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          
+                        <p class="text-[14px]">Instagram</p>
+                    </div>
+                    <div class="flex justify-end items-center grow h-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" color= "#06B6D4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-up-right-icon lucide-move-up-right"><path d="M13 5H19V11"/><path d="M19 5L5 19"/></svg></a>
+                    </div>
+                </div>
+
+
+                <a href="#">
+
+                <div class="flex items-start justify-between w-40 md:w-60 rounded border-1 border-[#94A3B8] px-2 py-1 hover:bg-[#06B6D4]"
+                data-aos="fade-left">
+
+                <div class="flex gap-1 items-center justify-center">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                        class="h-4 w-4"
+                        fill="#ffffff"
+                        viewBox="0 0 512 512">
+                            <path d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z"/></svg>
+          
+                        <p class="text-[14px]">Email</p>
+                    </div>
+
+                    <div class="flex justify-end items-center grow h-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" color="#06B6D4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-move-up-right-icon lucide-move-up-right"><path d="M13 5H19V11"/><path d="M19 5L5 19"/></svg>
+                    </a>
+                    </div>
+                </div>
+
+
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: true
+  });
+</script>
+
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+const openIcon = document.getElementById("open-icon");
+const closeIcon = document.getElementById("close-icon");
+
+menuBtn.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("hidden");
+
+    openIcon.classList.toggle("hidden");
+    closeIcon.classList.toggle("hidden");
+
+});
+</script>
+</body>
+</html>
